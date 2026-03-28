@@ -138,3 +138,9 @@ Durante la fase de inception se dejará configurado el repositorio con:
 - milestone `Sprint 3 - Creación y asociación`
 
 ---
+
+## Prototipo 
+
+[Prototipo](https://www.figma.com/design/g04fSQohrbxdgHL7kBm3em/Sin-t%C3%ADtulo?node-id=0-1&t=7jAyFy46xRfDhpht-1)
+
+---
