@@ -53,10 +53,10 @@ El proyecto se organiza en:
 
 | Integrante | Historias asignadas |
 |---|---|
-| Integrante 1 | HU01, HU05 |
-| Integrante 2 | HU02, HU06 |
-| Integrante 3 | HU03, HU07 |
-| Integrante 4 | HU04, HU08 |
+| Danna | HU01, HU05 |
+| Felipe | HU02, HU06 |
+| Diego | HU03, HU07 |
+| Gonzalo | HU04, HU08 |
 
 ## Navegación rápida
 
