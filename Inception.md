@@ -133,9 +133,9 @@ La priorización se definió con base en los siguientes criterios:
 
 Durante la fase de inception se dejará configurado el repositorio con:
 
-- milestone `Sprint 1 - Consulta de álbumes`
-- milestone `Sprint 2 - Artistas y coleccionistas`
-- milestone `Sprint 3 - Creación y asociación`
+- milestone `Sprint 1`
+- milestone `Sprint 2`
+- milestone `Sprint 3`
 
 ---
 
@@ -144,3 +144,9 @@ Durante la fase de inception se dejará configurado el repositorio con:
 [Prototipo](https://www.figma.com/design/g04fSQohrbxdgHL7kBm3em/Sin-t%C3%ADtulo?node-id=0-1&t=7jAyFy46xRfDhpht-1)
 
 ---
+## Evidencias de reuniones semanales
+
+### Semana 1 (23-29 de marzo)
+
+
+### Semana 2 (6-12 de abril)
