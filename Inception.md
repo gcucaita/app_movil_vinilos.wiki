@@ -148,5 +148,8 @@ Durante la fase de inception se dejará configurado el repositorio con:
 
 ### Semana 1 (23-29 de marzo)
 
+[Bitácora semana 1](https://github.com/gcucaita/app_movil_vinilos/blob/main/docs/ACTA%20DE%20REUNIÓN%20-%201%20Inception.pdf)
 
 ### Semana 2 (6-12 de abril)
+
+[Bitácora semana 2](https://github.com/gcucaita/app_movil_vinilos/blob/main/docs/ACTA%20DE%20REUNIÓN%20-%202%20Inception.pdf)
