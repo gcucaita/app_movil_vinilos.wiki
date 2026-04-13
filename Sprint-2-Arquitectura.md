@@ -1,0 +1,1 @@
+Documento de Arquitectura Sprint 2
