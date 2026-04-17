@@ -142,7 +142,7 @@ Durante la fase de inception se dejará configurado el repositorio con:
 ## Prototipo 
 
 [Prototipo](https://www.figma.com/design/g04fSQohrbxdgHL7kBm3em/Sin-t%C3%ADtulo?node-id=0-1&t=7jAyFy46xRfDhpht-1)
-> [!TIP]
+> [!NOTE]
 > Para una navegación sin contratiempos es importante ir a las opciones y seleccionar la opción ocultar la UI: 
 <img width="275" height="323" alt="image" src="https://github.com/user-attachments/assets/6fe3f0bc-9910-430a-902d-4909db641439" />
 
