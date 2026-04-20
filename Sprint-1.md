@@ -67,3 +67,10 @@ Al finalizar el sprint, la aplicación deberá permitir:
 - Navegar al detalle de un álbum
 - Mostrar información detallada del álbum seleccionado
 - Manejar errores y estados de carga de manera adecuada
+
+---
+## Evidencias de reuniones semanales
+
+### Semana 1 (13-19 de abril)
+
+[Bitácora semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBYtBCzYG8iS5FPyHEXw3thAa2KUFZ5-41TrBoy3_QpeQs?e=MjSsBa)
