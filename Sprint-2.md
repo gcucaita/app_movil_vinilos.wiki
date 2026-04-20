@@ -80,7 +80,10 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 - [ ] Crear Pull Request
 
 ---
+##Estrategia de pruebas
 
+Consultar [aquí](https://github.com/gcucaita/app_movil_vinilos/wiki/Sprint-2-Estrategia-de-Pruebas)
+---
 ## Resultado esperado del sprint
 
 Al finalizar el sprint, la aplicación deberá permitir:
