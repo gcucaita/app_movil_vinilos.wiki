@@ -157,3 +157,7 @@ Durante la fase de inception se dejará configurado el repositorio con:
 ### Semana 2 (6-12 de abril)
 
 [Bitácora semana 2](https://github.com/gcucaita/app_movil_vinilos/blob/main/docs/ACTA%20DE%20REUNIÓN%20-%202%20Inception.pdf)
+---
+## Retrospectiva
+
+Enlace a [Retrospectiva](https://miro.com/app/board/uXjVHfgYcj0=/) Starfish.
