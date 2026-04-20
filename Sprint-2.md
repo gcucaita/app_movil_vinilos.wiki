@@ -78,7 +78,9 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 - [ ] Crear pruebas de interfaz
 - [ ] Documentar la funcionalidad en wiki
 - [ ] Crear Pull Request
-
+---
+## Arquitectura
+Consultar [aquí](https://github.com/gcucaita/app_movil_vinilos/wiki/Sprint-2-Arquitectura)
 ---
 ## Estrategia de pruebas
 
