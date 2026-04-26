@@ -2,11 +2,10 @@
 Para realizar estas pruebas se utilizó el API de automatización de [Espresso](https://developer.android.com/training/testing/espresso), donde se crearon pruebas de UI a la aplicación desarrollada.
 
 ## HU01
-Para esta [HU01](https://github.com/gcucaita/app_movil_vinilos/issues/1) validando que se muestre correctamente en pantalla  el listado de albums.
+Para esta [HU01](https://github.com/gcucaita/app_movil_vinilos/issues/1) validando que se muestre correctamente en pantalla  el listado de albums. Clase de pruebas [AlbumListUiTest](https://github.com/gcucaita/app_movil_vinilos/blob/develop/app/src/androidTest/java/com/example/vinilosapp/ui/albums/list/AlbumListUiTest.kt)
 
 ## HU02
-Para esta [HU02](https://github.com/gcucaita/app_movil_vinilos/issues/2) validando que se muestre correctamente el de talle del album.
-
+Para esta [HU02](https://github.com/gcucaita/app_movil_vinilos/issues/2) validando que se muestre correctamente el de talle del album. Clase de pruebas [AlbumListUiTest](https://github.com/gcucaita/app_movil_vinilos/blob/develop/app/src/androidTest/java/com/example/vinilosapp/ui/albums/detail/AlbumDetailUiTest.kt)
 Reporte 
 
 # Reporte Espresso
