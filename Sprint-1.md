@@ -73,4 +73,7 @@ Al finalizar el sprint, la aplicación deberá permitir:
 
 ### Semana 1 (13-19 de abril)
 
-[Bitácora semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBYtBCzYG8iS5FPyHEXw3thAa2KUFZ5-41TrBoy3_QpeQs?e=MjSsBa)
+[Acta semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBYtBCzYG8iS5FPyHEXw3thAa2KUFZ5-41TrBoy3_QpeQs?e=MjSsBa)
+
+### Semana 2 (20-26 de abril)
+[Acta semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQC4cby9qjINR4CKAps0vRmqARykoF41sz7ngB2m1-XH5BA?e=TRaIdD)
