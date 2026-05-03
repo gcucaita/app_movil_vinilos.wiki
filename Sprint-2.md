@@ -95,3 +95,16 @@ Al finalizar el sprint, la aplicación deberá permitir:
 - consultar el listado de coleccionistas
 - navegar entre vistas de consulta de forma consistente
 - ampliar la cobertura funcional de la app con nuevas entidades del dominio
+---
+## Evidencias de reuniones semanales
+
+### Semana 5 (27 de abril-3 de mayo)
+
+[Acta semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQAiBBORjZw-Q5q2coKBk8xzATEQ38qRBjVbI2Vlke6J-EA?e=UWoObx)
+
+### Semana 6 (4-10 de mayo)
+[Acta semana 6]
+---
+### Retrospectiva
+
+[Starfish Retrospective](https://miro.com/app/board/uXjVHZHlRAw=/?share_link_id=714313731083)
