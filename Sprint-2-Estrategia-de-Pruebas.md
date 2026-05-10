@@ -140,4 +140,48 @@ Se envio la app a segundo plano y luego se trajo nuevamente al frente.
 - Al volver al frente, la memoria sube nuevamente a `116.80 MB`.
 - El tiempo de restauracion es bajo (`74 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
 - El comportamiento es consistente con una reactivacion liviana del estado visual.
+### Samsung Galaxy S22 Ultra - Android 13
+
+Se realizo un arranque en frio de la aplicacion desde proceso detenido.
+
+**Resultados:**
+
+- Tipo de arranque: `COLD`
+- `TotalTime`: `910 ms`
+- `WaitTime`: `918 ms`
+- `TOTAL PSS`: `112300 KB` (`109.67 MB`)
+- `TOTAL RSS`: `218900 KB` (`213.77 MB`)
+- CPU muestreada despues de abrir: `13.2%`
+- RAM del proceso reportada por `top`: `201 MB`
+
+**Interpretacion:**
+
+- El arranque inicial se mantiene en un rango bajo para un dispositivo de gama alta.
+- El mayor consumo de recursos ocurre durante la inicializacion de vistas, carga de recursos y primer consumo de datos, como es esperable.
+
+## 2. Background a Foreground
+
+Se envio la app a segundo plano y luego se trajo nuevamente al frente.
+
+**En background**
+
+- `TOTAL PSS`: `87400 KB` (`85.35 MB`)
+- `TOTAL RSS`: `194800 KB` (`190.23 MB`)
+
+**Al volver a foreground**
+
+- Tipo de arranque: `HOT`
+- `TotalTime`: `41 ms`
+- `WaitTime`: `46 ms`
+- `TOTAL PSS`: `107900 KB` (`105.37 MB`)
+- `TOTAL RSS`: `214500 KB` (`209.47 MB`)
+- CPU muestreada en la transicion: `0.5%`
+- RAM del proceso reportada por `top`: `193 MB`
+
+**Interpretacion:**
+
+- La memoria baja de `105.37 MB` visibles a `85.35 MB` cuando la aplicacion queda en segundo plano.
+- Al volver al frente, la memoria sube nuevamente a `105.37 MB`.
+- El tiempo de restauracion es muy bajo (`41 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
+- El comportamiento es consistente con una reactivacion rapida y liviana del estado visual.
 
