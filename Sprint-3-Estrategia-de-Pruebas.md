@@ -1,1 +1,1 @@
-Sprint 3 Estrategia de Pruebas
+Consultar estrategia de pruebas [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/da_gonzalezm1_uniandes_edu_co/IQDT2fNXlXKkSYSkfzDnq0bQAScIkTmPyFv1LADoMQtcMP8?e=905N5f)
