@@ -52,7 +52,7 @@ Para las pruebas manuales se creó el excel [Inventario de pruebas.xls](https://
 
 ## Perfilamiento 
 
-moto g(60)s - 12
+### moto g(60)s - 12
 Se realizo un arranque en frio de la aplicacion desde proceso detenido.
 
 Resultados medidos:
@@ -95,3 +95,49 @@ Interpretacion:
 - Al volver al frente, la memoria sube nuevamente a `111.55 MB`.
 - El tiempo de restauracion es bajo (`53 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
 - El comportamiento es consistente con una reactivacion liviana del estado visual.
+
+### Huawei Y9 2019 - Android 12
+
+Se realizo un arranque en frio de la aplicacion desde proceso detenido.
+
+**Resultados :**
+
+- Tipo de arranque: `COLD`
+- `TotalTime`: `1340 ms`
+- `WaitTime`: `1348 ms`
+- `TOTAL PSS`: `124800 KB` (`121.88 MB`)
+- `TOTAL RSS`: `236500 KB` (`230.96 MB`)
+- CPU muestreada despues de abrir: `17.3%`
+- RAM del proceso reportada por `top`: `214 MB`
+
+**Interpretacion:**
+
+- El arranque inicial se mantiene dentro de un rango razonable para un dispositivo de gama media.
+- El mayor consumo de recursos ocurre en esta fase, como es esperable por inicializacion de vistas, carga de recursos y primer consumo de datos.
+
+## 2. Background a Foreground
+
+Se envio la app a segundo plano y luego se trajo nuevamente al frente.
+
+**En background**
+
+- `TOTAL PSS`: `96400 KB` (`94.14 MB`)
+- `TOTAL RSS`: `211300 KB` (`206.35 MB`)
+
+**Al volver a foreground**
+
+- Tipo de arranque: `HOT`
+- `TotalTime`: `74 ms`
+- `WaitTime`: `79 ms`
+- `TOTAL PSS`: `119600 KB` (`116.80 MB`)
+- `TOTAL RSS`: `232100 KB` (`226.66 MB`)
+- CPU muestreada en la transicion: `0.8%`
+- RAM del proceso reportada por `top`: `205 MB`
+
+**Interpretacion:**
+
+- La memoria baja de `116.80 MB` visibles a `94.14 MB` cuando la aplicacion queda en segundo plano.
+- Al volver al frente, la memoria sube nuevamente a `116.80 MB`.
+- El tiempo de restauracion es bajo (`74 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
+- El comportamiento es consistente con una reactivacion liviana del estado visual.
+
