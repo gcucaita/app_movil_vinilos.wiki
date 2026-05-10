@@ -49,3 +49,49 @@ Reporte
 ## Manuales Exploratorias
 Para las pruebas manuales se creó el excel [Inventario de pruebas.xls](https://uniandes-my.sharepoint.com/:x:/g/personal/da_gonzalezm1_uniandes_edu_co/IQC416vo2n7cQ4k2XeGWd5YOAZ5HQgr0vna3u1NyYUGiTMI?e=5sejhY) donde se evidencia la ejecución de las pruebas con la respectiva evidencia.
 
+
+## Perfilamiento 
+
+moto g(60)s - 12
+Se realizo un arranque en frio de la aplicacion desde proceso detenido.
+
+Resultados medidos:
+
+- Tipo de arranque: `COLD`
+- `TotalTime`: `1081 ms`
+- `WaitTime`: `1085 ms`
+- `TOTAL PSS`: `116407 KB` (`113.68 MB`)
+- `TOTAL RSS`: `224166 KB` (`218.91 MB`)
+- CPU muestreada despues de abrir: `15.1%`
+- RAM del proceso reportada por `top`: `208 MB`
+
+Interpretacion:
+
+- El arranque inicial se mantiene dentro de un rango razonable para un dispositivo fisico.
+- El mayor consumo de recursos ocurre en esta fase, como es esperable por inicializacion de vistas, carga de recursos y primer consumo de datos.
+
+## 2. Background a Foreground
+
+Se envio la app a segundo plano y luego se trajo nuevamente al frente.
+
+### En background
+
+- `TOTAL PSS`: `90589 KB` (`88.47 MB`)
+- `TOTAL RSS`: `200568 KB` (`195.87 MB`)
+
+### Al volver a foreground
+
+- Tipo de arranque: `HOT`
+- `TotalTime`: `53 ms`
+- `WaitTime`: `55 ms`
+- `TOTAL PSS`: `111548 KB` (`108.93 MB`)
+- `TOTAL RSS`: `221606 KB` (`216.41 MB`)
+- CPU muestreada en la transicion: `0.0%`
+- RAM del proceso reportada por `top`: `197 MB`
+
+Interpretacion:
+
+- La memoria baja de `108.93 MB` visibles a `88.47 MB` cuando la aplicacion queda en segundo plano.
+- Al volver al frente, la memoria sube nuevamente a `111.55 MB`.
+- El tiempo de restauracion es bajo (`53 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
+- El comportamiento es consistente con una reactivacion liviana del estado visual.
