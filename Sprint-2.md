@@ -105,6 +105,67 @@ Al finalizar el sprint, la aplicación deberá permitir:
 ### Semana 6 (4-10 de mayo)
 [Acta semana 6]
 ---
+## Aplicar micro-optimizaciones
+
+### 1. Compatibilidad de colores en `MainActivity`
+
+Se reemplazaron llamadas a `getColor(...)` por `ContextCompat.getColor(...)` para evitar errores de compatibilidad con `minSdk 21`.
+
+Archivo modificado:
+
+- `app/src/main/java/com/example/vinilosapp/MainActivity.kt`
+
+Impacto:
+
+- elimina errores `NewApi`
+- mejora compatibilidad con versiones antiguas de Android
+
+### 2. Uso correcto de `tint` en layouts AppCompat
+
+Se reemplazo `android:tint` por `app:tint` en vistas `ImageView` dentro de layouts compatibles con AppCompat.
+
+Archivos modificados:
+
+- `app/src/main/res/layout/activity_main.xml`
+- `app/src/main/res/layout/activity_musician_list.xml`
+- `app/src/main/res/layout/activity_collector_list.xml`
+- `app/src/main/res/layout/item_collector.xml`
+- `app/src/main/res/layout/item_musician.xml`
+- `app/src/main/res/layout/view_header.xml`
+
+Impacto:
+
+- elimina errores `UseAppTint`
+- mejora consistencia visual en distintos niveles de API
+
+### 3. Limpieza menor de codigo
+
+Se renombro un parametro lambda no utilizado a `_` para eliminar una advertencia innecesaria y hacer el codigo mas claro.
+
+Archivo modificado:
+
+- `app/src/main/java/com/example/vinilosapp/ui/collectors/CollectorsListActivity.kt`
+
+Impacto:
+
+- reduce ruido de compilacion
+- mejora legibilidad
+
+## Resultado de validacion
+
+Se ejecuto nuevamente:
+
+- `./gradlew.bat lintDebug`
+
+Resultado:
+
+- `BUILD SUCCESSFUL`
+
+## Resumen
+
+Se aplicaron micro-optimizaciones enfocadas en compatibilidad Android y limpieza de codigo, corrigiendo los 10 errores que estaban bloqueando Lint. No se hicieron cambios de arquitectura ni refactors grandes; solo ajustes pequenos, seguros y de bajo riesgo.
+
+---
 ### Retrospectiva
 
 [Starfish Retrospective](https://miro.com/app/board/uXjVHZHlRAw=/?share_link_id=714313731083)
