@@ -105,6 +105,7 @@ Al finalizar el sprint, la aplicación deberá permitir:
 ### Semana 6 (4-10 de mayo)
 
 [Acta semana 6](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQB063By4bRGS6m44MAmNRGlAbwHpFakvy5QF6fDCTWWV6Y?e=tlPUHo)
+
 ---
 ## Aplicar micro-optimizaciones
 
