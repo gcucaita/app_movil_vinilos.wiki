@@ -82,9 +82,8 @@ Al finalizar el sprint, la aplicación deberá permitir:
 
 <h2>Velocidad y planificación</h2>
 <p>El sprint fue planificado con <strong>8 puntos de historia de usuario</strong> distribuidos de forma equitativa: <strong>4 puntos esperados por semana</strong>. La gráfica de burndown revela un comportamiento desigual entre las dos semanas, aunque el resultado final fue satisfactorio:</p>
-<hr>
 
-![BurndownChart](https://uniandes-my.sharepoint.com/:i:/g/personal/af_gonzalezs1_uniandes_edu_co/IQAcbRJjEvKbQ4L1GQHyqPr6AWkjiMHZKSbgM-Vo00sLgt8?e=ASWrj4)
+![BurndownChart](https://github.com/gcucaita/app_movil_vinilos/blob/assets/docs/velocidad.png)
 
 <h2>Semana 1 — por debajo del objetivo</h2>
 <p>Al cierre de la primera semana se completaron únicamente <strong>2 de los 4 puntos</strong> proyectados, generando una <strong>deuda de 2 puntos</strong> (50% de incumplimiento semanal). Esto pudo deberse a:</p>
