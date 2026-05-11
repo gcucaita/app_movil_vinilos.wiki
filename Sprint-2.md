@@ -168,6 +168,38 @@ Resultado:
 Se aplicaron micro-optimizaciones enfocadas en compatibilidad Android y limpieza de codigo, corrigiendo los 10 errores que estaban bloqueando Lint. No se hicieron cambios de arquitectura ni refactors grandes; solo ajustes pequenos, seguros y de bajo riesgo.
 
 ---
+# Análisis de Desempeño
+
+## Resumen General
+
+La aplicación presenta un comportamiento estable en términos de consumo de CPU y memoria durante los escenarios principales de uso, incluyendo arranque, transición entre background y foreground, reposo e interacción con pantallas de listado y detalle.
+
+## Hallazgos Principales
+
+- El mayor consumo de recursos ocurre durante el arranque inicial, lo cual es esperado por la carga de vistas, recursos y primeras consultas al backend.
+- En reposo, la aplicación mantiene un uso bajo de CPU y un consumo de memoria estable.
+- Al pasar de background a foreground, la restauración de la interfaz es rápida y no presenta picos importantes de CPU.
+- No se evidencian bloqueos prolongados de interfaz en los flujos analizados.
+- La memoria tiende a estabilizarse después de la interacción, lo que sugiere una liberación adecuada de recursos.
+
+## Mejoras Aplicadas
+
+- Se reforzó el uso de corrutinas para ejecutar operaciones de red y acceso a datos fuera del hilo principal.
+- Se redujo el impacto de cachés en memoria, manteniendo solo las instantáneas necesarias.
+- Se ajustó la liberación de recursos visuales en pantallas de detalle para evitar retención innecesaria de memoria.
+
+## Impacto Esperado
+
+- Mejor respuesta de la interfaz bajo operaciones de carga.
+- Menor presión de memoria durante la navegación entre pantallas.
+- Comportamiento mas consistente en dispositivos de gama media y alta.
+
+## Conclusión
+
+En general, la aplicación muestra un desempeño adecuado y estable. Las optimizaciones aplicadas mejoran la capacidad de respuesta y reducen el impacto en memoria sin alterar el comportamiento funcional principal.
+
+
+---
 ### Retrospectiva
 
 [Starfish Retrospective]
