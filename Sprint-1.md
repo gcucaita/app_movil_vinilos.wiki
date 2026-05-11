@@ -57,15 +57,6 @@ Como usuario visitante quiero ver el detalle de un álbum para ampliar la inform
 - [ ] Crear Pull Request
 
 ---
-## Evidencias de reuniones semanales
-
-### Semana 1 (13-19 de abril)
-
-[Acta semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBYtBCzYG8iS5FPyHEXw3thAa2KUFZ5-41TrBoy3_QpeQs?e=MjSsBa)
-
-### Semana 2 (20-26 de abril)
-[Acta semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQC4cby9qjINR4CKAps0vRmqARykoF41sz7ngB2m1-XH5BA?e=TRaIdD)
----
 ## Resultado esperado del sprint
 
 Al finalizar el sprint, la aplicación deberá permitir:
@@ -75,7 +66,16 @@ Al finalizar el sprint, la aplicación deberá permitir:
 - Navegar al detalle de un álbum
 - Mostrar información detallada del álbum seleccionado
 - Manejar errores y estados de carga de manera adecuada
+---
+## Evidencias de reuniones semanales
 
+### Semana 1 (13-19 de abril)
+
+[Acta semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBYtBCzYG8iS5FPyHEXw3thAa2KUFZ5-41TrBoy3_QpeQs?e=MjSsBa)
+
+### Semana 2 (20-26 de abril)
+[Acta semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQC4cby9qjINR4CKAps0vRmqARykoF41sz7ngB2m1-XH5BA?e=TRaIdD)
+---
 ### Retrospectiva
 
 [Starfish Retrospective](https://miro.com/app/board/uXjVHZHlRAw=/?share_link_id=714313731083)
