@@ -89,3 +89,12 @@ Al finalizar el sprint, la aplicación deberá permitir:
 - asociar tracks a un álbum existente
 - cerrar el alcance funcional definido para el proyecto
 - entregar una versión más completa e integrada de la aplicación
+---
+## Evidencias de reuniones semanales
+
+### Semana 7 (11-17 de mayo)
+
+[Acta semana 7]
+### Semana 8 (18-24 de mayo)
+
+[Acta semana 8]
