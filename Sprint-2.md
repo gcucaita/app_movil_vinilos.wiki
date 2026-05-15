@@ -202,4 +202,4 @@ En general, la aplicación muestra un desempeño adecuado y estable. Las optimiz
 ---
 ### Retrospectiva
 
-[Starfish Retrospective]
+[Starfish Retrospective](https://miro.com/app/board/uXjVHTUu4Bs=/?share_link_id=10286848669)
