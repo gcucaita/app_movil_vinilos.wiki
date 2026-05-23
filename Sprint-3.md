@@ -101,4 +101,4 @@ Al finalizar el sprint, la aplicación deberá permitir:
 
 ---
 ## Arquitectura
-Consultar [aquí](https://github.com/gcucaita/app_movil_vinilos/wiki/Sprint-2-Arquitectura)
+Consultar [aquí](https://github.com/gcucaita/app_movil_vinilos/wiki/Sprint-3-Arquitectura)
