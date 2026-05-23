@@ -172,7 +172,6 @@ Se realizó un análisis de accesibilidad sobre las pantallas principales de la 
 - Lista de coleccionistas (`CollectorListActivity`)
 - Detalle de coleccionista (`CollectorDetailActivity`)
 
-# Reporte de Accesibilidad - VinilosApp
 **Herramienta:** Accessibility Scanner (Google)  
 **Fecha:** Mayo 2026  
 **Versión:** Sprint 3  
@@ -226,32 +225,33 @@ coverImage.contentDescription = "Portada de ${album.name}"
 ```
 Resultado:
 Mejora en la accesibilidad para usuarios que utilizan TalkBack u otros lectores de pantalla.
-3. Elementos interactivos sin descripción accesible
-Descripción del hallazgo:
+### 3. Elementos interactivos sin descripción accesible
+**Descripción del hallazgo:**  
 Se identificaron elementos interactivos sin contentDescription, incluyendo botones flotantes y controles de filtrado.
-Mejora aplicada:
+**Mejora aplicada:**
 ```kotlin
 android:contentDescription="Crear nuevo álbum"
 ```
-Resultado: 
+**Resultado**: 
 Los controles ahora son interpretables por tecnologías de asistencia. 
 
-4. Contraste de texto
-Descripción del hallazgo: 
+### 4. Contraste de texto
+**Descripción del hallazgo:**  
 Se detectaron textos secundarios con contraste insuficiente respecto al fondo oscuro, especialmente en metadatos y etiquetas auxiliares.
-Mejora aplicada:  Se ajustaron los colores para mejorar el contraste 
-Resultado:
+**Mejora aplicada:** 
+ Se ajustaron los colores para mejorar el contraste 
+**Resultado**:
 Se mejora la legibilidad en condiciones de baja iluminación y usuarios con baja visión.
 
-5. Campos de formulario sin etiqueta accesible
-Descripción del hallazgo:
+### 5. Campos de formulario sin etiqueta accesible
+**Descripción del hallazgo:**
 Los campos EditText dependían únicamente del hint, el cual no es persistente ni siempre interpretado correctamente por lectores de pantalla.
-Mejora aplicada:
+**Mejora aplicada:**
 <TextView
     android:id="@+id/labelAlbumName"
     android:labelFor="@id/etAlbumName"
     android:text="ALBUM NAME"/>
-Resultado:
+**Resultado:**
 Mejora significativa en la navegación por formularios mediante accesibilidad.
 
 # 5. Perfilamiento
