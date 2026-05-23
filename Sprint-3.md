@@ -98,3 +98,7 @@ Al finalizar el sprint, la aplicación deberá permitir:
 ### Semana 8 (18-24 de mayo)
 
 [Acta semana 8]
+
+---
+## Arquitectura
+Consultar [aquí](https://github.com/gcucaita/app_movil_vinilos/wiki/Sprint-2-Arquitectura)
