@@ -158,6 +158,7 @@ viewModel.createdAlbumId = albumId
 ---
 
 # 4. Reporte de accesibilidad
+[Reporte de accesibilidad antes de las correcciones](https://uniandes-my.sharepoint.com/:f:/g/personal/da_gonzalezm1_uniandes_edu_co/IgB7Tw0IidWwR6denti5QqeKATh_rk4O2i0WSA2HKKQDvUk?e=c5HOIy)
 
 ## Descripción
 
