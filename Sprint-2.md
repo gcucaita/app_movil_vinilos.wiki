@@ -203,3 +203,30 @@ En general, la aplicación muestra un desempeño adecuado y estable. Las optimiz
 ### Retrospectiva
 
 [Starfish Retrospective](https://miro.com/app/board/uXjVHTUu4Bs=/?share_link_id=10286848669)
+
+<h2>Velocidad y planificación</h2>
+<p>El Sprint 2 incrementó la carga de trabajo a 11 puntos de historia de usuario, distribuidos de forma asimétrica: 5 puntos en la primera semana y 6 en la segunda. Este reparto reconoce que el equipo tiene mayor capacidad hacia el cierre del sprint, lo que es un avance en la planificación respecto al Sprint 1.</p>
+
+![BurndownChart_sprint2](https://github.com/gcucaita/app_movil_vinilos/blob/assets/docs/velocidad_2.png)
+
+<h2>Semana 1</h2>
+<p>Se completaron 4 de los 5 puntos planificados, generando una deuda de 1 punto (20% de incumplimiento). La brecha con la línea ideal es notablemente menor que en el Sprint 1, donde el desvío fue del 50%. Esto indica una mejora en la estimación y en el ritmo de trabajo temprano.</p>
+
+<h2>Semana 2</h2>
+<p>El equipo entregó 7 puntos en la segunda semana (6 planificados + 1 de deuda), logrando el 100% del sprint. A diferencia del Sprint 1, donde la recuperación exigió duplicar la velocidad, aquí bastó con un incremento de un solo punto sobre la meta semanal, lo que refleja un ritmo más sostenible.</p>
+
+Semana | Puntos esperados | Puntos entregados | Diferencia
+-- | -- | -- | --
+Semana 1 | 5 | 4 | −1 pt
+Semana 2 | 6 | 7 | +1 pt
+Total | 11 | 11 | 0 pts
+
+<h2>Comparativa entre sprints</h2>
+
+Sprint| Puntos totales| Deuda semana 1 | % deuda | % Sprint completado
+-- | -- | -- | -- | --
+Sprint 1 | 8 | 2 pts | 50% | 100%
+Sprint 2 | 11 | 1 pt | 20% | 100%
+
+<h2>Conclusiones y acciones para el próximo sprint</h2>
+<p>El equipo demuestra una mejora sostenida en precisión de estimación y capacidad de entrega. Para el Sprint 3 se recomienda mantener la distribución asimétrica si el equipo naturalmente acelera en la segunda semana, revisar qué bloqueó el punto pendiente en semana 1 para evitar patrones repetitivos, y evaluar si es viable comprometer 12 o más puntos, dado el crecimiento de la velocidad observada.</p>
