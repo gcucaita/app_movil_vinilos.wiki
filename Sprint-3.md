@@ -95,9 +95,9 @@ Al finalizar el sprint, la aplicación deberá permitir:
 ### Semana 7 (11-17 de mayo)
 
 [Acta semana 7](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQCYBxrekvf_Ro7o0hBeNFH4AWZmEK-xsNql7U9C_w_Qekc?e=y5kswD)
-### Semana 8 (18-24 de mayo)
+### Semana 8 (18-23 de mayo)
 
-[Acta semana 8]
+[Acta semana 8](https://uniandes-my.sharepoint.com/:b:/g/personal/af_gonzalezs1_uniandes_edu_co/IQBcg-o-RdaJSaxWdzuHrJIGAfPrvFy3vLVW10lcQjKYCrU?e=5RyA0B)
 
 ---
 ## Arquitectura
