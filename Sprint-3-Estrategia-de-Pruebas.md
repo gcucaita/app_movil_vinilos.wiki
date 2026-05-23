@@ -1,5 +1,5 @@
 ## Sprint 2 Estrategia de Pruebas
-Consultar [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/da_gonzalezm1_uniandes_edu_co/IQCWHqY6HTqnS4zoYelTO1FVAY83uXOYR40SfsarHOBSqE4?e=1yirQS
+Consultar [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/da_gonzalezm1_uniandes_edu_co/IQCWHqY6HTqnS4zoYelTO1FVAY83uXOYR40SfsarHOBSqE4?e=1yirQS) 
 
 
 ## Resultados de la estrategia de pruebas 
@@ -249,3 +249,112 @@ Se envio la app a segundo plano y luego se trajo nuevamente al frente.
 - El tiempo de restauracion es muy bajo (`41 ms`) y el consumo de CPU en la muestra tomada fue practicamente nulo.
 - El comportamiento es consistente con una reactivacion rapida y liviana del estado visual.
 
+# Analisis de desempeno `profilers3.png`
+
+
+
+La aplicacion no muestra una degradacion severa de rendimiento en la captura analizada.
+El CPU se mantiene bajo la mayor parte del tiempo, con picos puntuales asociados al uso de pantallas y carga de informacion.
+
+No se observa saturacion sostenida del procesador, pero si hay dos senales que conviene vigilar:
+
+- cantidad relativamente alta de hilos activos
+- varios cambios de actividad en una ventana corta de tiempo
+
+## Hallazgos
+
+### 1. Uso de CPU
+
+El grafico de `LIVE_CPU` se mantiene en niveles bajos o medios durante casi toda la sesion.
+Hay picos aislados, incluyendo uno mas pronunciado cerca de la mitad del registro, pero no hay un tramo largo con CPU alta constante.
+
+Esto sugiere:
+
+- trabajo puntual por render, red o carga de pantallas
+- ausencia de loops intensivos o computo pesado sostenido
+- comportamiento razonable para una app basada en navegacion, listas y consumo de API
+
+### 2. Picos de actividad
+
+Los picos visibles parecen alinearse con eventos normales de UX:
+
+- apertura de `MainActivity`
+- entrada a detalle de album
+- navegacion por pantallas de musicos y coleccionistas
+- apertura o cierre de `CreateAlbumActivity`
+
+El patron parece transaccional, no permanente.
+Eso normalmente indica que el trabajo ocurre cuando el usuario interactua, no en segundo plano de forma continua.
+
+### 3. Navegacion entre actividades
+
+La linea superior del profiler muestra varias actividades distintas en una sola sesion.
+Tambien se ve al menos una actividad en estado `stopped - destroyed`.
+
+Eso es relevante para rendimiento porque:
+
+- reduce el riesgo de acumulacion innecesaria de pantallas
+- sugiere que el ciclo de vida no esta dejando todas las actividades vivas
+- apunta a una navegacion funcional, aunque intensiva en pruebas
+
+### 4. Hilos
+
+En la captura se observan alrededor de `71` a `78` hilos.
+Ese numero no implica por si mismo un problema critico, pero si es alto para una lectura rapida y amerita seguimiento.
+
+Posibles causas:
+
+- pools internos de Retrofit, OkHttp o Glide
+- corrutinas ejecutando trabajo concurrente
+- hilos del sistema y de rendering
+- pruebas o navegacion rapida generando trabajo paralelo
+
+Riesgo asociado:
+
+- overhead por coordinacion
+- mayor costo de cambio de contexto
+- mas dificultad para detectar tareas que quedan activas innecesariamente
+
+### 5. Relacion CPU y memoria
+
+No se observa un crecimiento sostenido de memoria asociado a los picos de CPU.
+Eso es una buena senal porque indica que la app parece absorber trabajo puntual sin entrar en degradacion progresiva durante la captura.
+
+## Interpretacion tecnica
+
+Con esta evidencia, el comportamiento general parece ser:
+
+- rendimiento aceptable en una sesion de navegacion normal
+- picos esperables por carga de UI y datos
+- sin bloqueo evidente del hilo principal en la vista mostrada
+
+Lo que no se puede afirmar solo con esta imagen es:
+
+- si hubo frames perdidos o jank
+- si alguna pantalla tarda demasiado en primer render
+- si hay operaciones de red o imagenes demasiado pesadas en el hilo principal
+
+Para eso haria falta `System Trace`, `Frame Rendering` o una corrida mas larga.
+
+## Riesgos de desempeno a vigilar
+
+1. Exceso de hilos activos durante sesiones largas.
+2. Picos de CPU al abrir detalles o cambiar de pantalla repetidamente.
+3. Posible sobrecosto por carga de imagenes en listas y detalles.
+4. Trabajo repetido en recargas manuales o al volver a una pantalla.
+
+## Recomendaciones
+
+1. Tomar una traza de `System Trace` durante navegacion completa entre albumes, musicos y coleccionistas.
+2. Medir `Frame Rendering` para confirmar si los picos generan jank visible.
+3. Revisar si las cargas de red se duplican al recrear actividades.
+4. Vigilar el uso de Glide y el tamano real de imagenes cargadas.
+5. Verificar que adapters, observers y watchers no sigan activos tras destruir pantallas.
+6. Monitorear si el numero de hilos sigue creciendo despues de varios ciclos de uso.
+
+## Dictamen
+
+- Estado visual del desempeno: `estable con picos normales`
+- Severidad observada: `baja a media`
+- Principal punto de atencion: `conteo de hilos y costo de navegacion repetida`
+- Siguiente prueba recomendada: `System Trace + Frame Rendering durante flujo completo`
