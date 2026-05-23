@@ -159,7 +159,7 @@ viewModel.createdAlbumId = albumId
 
 # 4. Reporte de accesibilidad
 [Reporte de accesibilidad antes de las correcciones](https://uniandes-my.sharepoint.com/:f:/g/personal/da_gonzalezm1_uniandes_edu_co/IgB7Tw0IidWwR6denti5QqeKATh_rk4O2i0WSA2HKKQDvUk?e=c5HOIy)
-
+[Reporte de accesibilidad después de las correcciones](https://uniandes-my.sharepoint.com/:f:/g/personal/da_gonzalezm1_uniandes_edu_co/IgABtWV9LhayTZrP-lV2WGHdAUh-IZ2LnqfiO8lGSKz2ryE?e=XbnZq5)
 ## Descripción
 
 Se realizó un análisis de accesibilidad sobre las pantallas principales de la aplicación usando **Accessibility Scanner** de Google y revisión manual contra los criterios **WCAG 2.1**.
